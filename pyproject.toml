@@ -1,0 +1,25 @@
+[project]
+name = "akakce-kit"
+version = "0.1.0"
+description = "Akakce (Turkish price comparison) scraper: search cards, product offers with direct marketplace links, and a SQLite price-history layer."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "atmacamavi" }]
+keywords = ["akakce", "price-comparison", "scraper", "turkey", "e-commerce"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+]
+
+[project.urls]
+Homepage = "https://github.com/atmacamavi/akakce-kit"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["akakce"]
